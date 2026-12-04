@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=RustXO
+Comment=Play classic and super tic tac toe
+Exec=rustxo
+Icon=rustxo
+Terminal=false
+Categories=Game;BoardGame;
+StartupNotify=true

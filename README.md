@@ -1,4 +1,4 @@
-# rust-xo
+# RustXO
 
 A Rust desktop tic tac toe game for Linux/Arch.
 
